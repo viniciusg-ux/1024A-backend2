@@ -8,8 +8,10 @@
 </head>
 
 <body>
-    <h1>Olá Mundo!</h1>
-    <div id="lista-pedidos">
+    <main>
+        <div id="lista-pedidos">
+    </main>
+    
 
     </div>
     <script>
@@ -19,7 +21,7 @@
             const div = document.getElementById("lista-pedidos")
             console.log(dados)
             for (let i = 0; i < dados.length; i++) {
-                div.innerText += `${dados[i].nome} ${dados[i].valor_total}\n`
+            div.innerText += `${dados[i].nome} ${dados[i].valor_total}\n`
             }
         }
         buscaDados()
